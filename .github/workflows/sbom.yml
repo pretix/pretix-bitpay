@@ -23,7 +23,6 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: '24.x'
-        if: "${{ hashFiles('package.json') != '' }}"
       - name: Install Python dependencies
         run: pip3 install -U "prisma-sbom-submit[python]"
         - name: Create SBOM
