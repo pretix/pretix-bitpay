@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-03-21 15:17+0100\n"
-"PO-Revision-Date: 2024-11-08 06:00+0000\n"
-"Last-Translator: CVZ-es <damien.bremont@casadevelazquez.org>\n"
-"Language-Team: Spanish <https://translate.pretix.eu/projects/pretix/"
-"pretix-plugin-bitpay/es/>\n"
+"PO-Revision-Date: 2026-12-19 09:00+0000\n"
+"Last-Translator: Tim <plicnetwork@gmail.com>\n"
+"Language-Team: Spanish <https://translate.pretix.eu/projects/pretix/pretix-"
+"plugin-bitpay/es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.8.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: pretix_bitpay/__init__.py:10 pretix_bitpay/__init__.py:13
 #: pretix_bitpay/payment.py:32
@@ -27,11 +27,12 @@ msgstr "BitPay"
 #: pretix_bitpay/__init__.py:17
 msgid "Receive Crypto payments via BitPay-compatible payment providers."
 msgstr ""
-"Reciba pagos Crypto a través de proveedores de pago compatibles con BitPay."
+"Reciba pagos en criptomonedas a través de proveedores de servicios de pago "
+"compatibles con BitPay."
 
 #: pretix_bitpay/payment.py:36
 msgid "Crypto"
-msgstr "Crypto"
+msgstr "Criptomonedas"
 
 #: pretix_bitpay/payment.py:54
 msgid ""
@@ -40,10 +41,10 @@ msgid ""
 "account. A BitPay site will open in a new tab. Return to this page and "
 "refresh it after you authorized the token at BitPay."
 msgstr ""
-"Para aceptar pagos a través de BitPay, necesitará una cuenta en BitPay. "
-"Haciendo clic en el siguiente botón, puede conectar pretix a su cuenta "
-"BitPay. Se abrirá una página de BitPay en una nueva pestaña. Vuelva a esta "
-"página y actualícela después de autorizar el token en BitPay."
+"Para aceptar pagos a través de BitPay, necesita una cuenta de BitPay. Pulse "
+"el siguiente botón para conectar pretix a su cuenta de BitPay. Se abrirá una "
+"página de BitPay en una nueva pestaña. Vuelva a esta página y actualícela "
+"después de autorizar el token en BitPay."
 
 #: pretix_bitpay/payment.py:61
 msgid "Connect with BitPay"
@@ -58,12 +59,12 @@ msgid ""
 "Alternatively, you can connect with a third-party provider using a BitPay-"
 "compatible API. Enter the URL here you want to connect to."
 msgstr ""
-"Alternativamente, puede conectar con un proveedor externo utilizando una API "
-"compatible con BitPay. Introduzca aquí la URL a la que desea conectar."
+"Como alternativa, puede conectarse a un proveedor externo mediante una API "
+"compatible con BitPay. Introduzca aquí la URL a la que desea conectarse."
 
 #: pretix_bitpay/payment.py:73
 msgid "Start pairing"
-msgstr "Inciar emparejamiento"
+msgstr "Iniciar vinculación"
 
 #: pretix_bitpay/payment.py:83
 msgid "Disconnect from BitPay"
@@ -83,41 +84,41 @@ msgid ""
 "BitPay-compatible services, you can set the name of the payment method here "
 "to reflect the coins you are actually accepting."
 msgstr ""
-"Dado que puede aceptar una variedad de diferentes criptomonedas con BitPay y "
-"servicios compatibles con BitPay, puede establecer el nombre del método de "
-"pago aquí para reflejar las monedas que realmente están aceptados."
+"Como puede aceptar distintas criptomonedas con BitPay y los servicios "
+"compatibles con BitPay, puede configurar aquí el nombre del método de pago "
+"para que refleje las criptomonedas que acepta."
 
 #: pretix_bitpay/payment.py:142
 msgid ""
 "The BitPay plugin is operating in test mode. No money will actually be "
 "transferred."
 msgstr ""
-"El plugin de BitPay está funcionando en modo de prueba. En realidad no se "
-"transferirá ningún dinero."
+"El plugin de BitPay está funcionando en modo de prueba. No se transferirá "
+"dinero real."
 
 #: pretix_bitpay/payment.py:171 pretix_bitpay/payment.py:215
 msgid ""
 "We had trouble communicating with BitPay. Please try again and get in touch "
 "with us if this problem persists."
 msgstr ""
-"Hemos tenido problemas para comunicar con BitPay. Vuelva a intentarlo y "
+"Se ha producido un problema de comunicación con BitPay. Inténtelo de nuevo y "
 "póngase en contacto con nosotros si el problema persiste."
 
 #: pretix_bitpay/payment.py:224
 msgid "BitPay reported an error: {}"
-msgstr "BitPay reportó un error: {}"
+msgstr "BitPay ha notificado un error: {}"
 
 #: pretix_bitpay/payment.py:231
 msgid ""
 "We had trouble communicating with BitPay. Please try again and contact "
 "support if the problem persists."
 msgstr ""
-"Hemos tenido problemas para comunicar con BitPay. Por favor, inténtelo de "
-"nuevo y póngase en contacto con soporte si el problema persiste."
+"Se ha producido un problema de comunicación con BitPay. Inténtelo de nuevo y "
+"póngase en contacto con el servicio de asistencia si el problema persiste."
 
 #: pretix_bitpay/signals.py:25
 msgid "BitPay reported an event: {}"
-msgstr "BitPay reportó un evento: {}"
+msgstr "BitPay ha notificado un evento: {}"
 
 #: pretix_bitpay/templates/pretix_bitpay/action_overpaid.html:5
 #, python-format
@@ -127,10 +128,11 @@ msgid ""
 "Therefore, the payment could not be accepted. Please contact the user and "
 "refund the money via BitPay's interface."
 msgstr ""
-"La factura BitPay <a %(bp_href)s>%(charge)s</a> se ha generado con éxito, "
-"pero el pedido %(order)s ha expirado y el producto se ha agotado mientras "
-"tanto. Por lo tanto, no se ha podido aceptar el pago. Póngase en contacto "
-"con el usuario y devuélvale el dinero a través de la interfaz de BitPay."
+"El pago de la factura de BitPay <a %(bp_href)s>%(charge)s</a> se ha "
+"completado correctamente, pero el pedido %(order)s ha caducado y el producto "
+"se ha agotado mientras tanto. Por tanto, no se ha podido aceptar el pago. "
+"Póngase en contacto con el usuario y reembolse el importe a través de la "
+"interfaz de BitPay."
 
 #: pretix_bitpay/templates/pretix_bitpay/action_refund.html:5
 #, python-format
@@ -139,9 +141,9 @@ msgid ""
 "failed or refunded. Do you want to mark the matching order (%(order)s) as "
 "refunded?"
 msgstr ""
-"BitPay ha informado de que la factura <a %(bp_href)s>%(charge)s</a> ha "
-"fallado o se ha reembolsado. ¿Desea marcar el pedido (%(order)s) como "
-"reembolsado?"
+"BitPay ha informado de que el pago de la factura <a %(bp_href)s>%(charge)s</"
+"a> ha fallado o se ha reembolsado. ¿Desea marcar el pedido correspondiente (%"
+"(order)s) como reembolsado?"
 
 #: pretix_bitpay/templates/pretix_bitpay/checkout_payment_confirm.html:3
 #: pretix_bitpay/templates/pretix_bitpay/checkout_payment_form.html:2
@@ -150,9 +152,9 @@ msgid ""
 "complete your payment. You will then be redirected back here to get your "
 "tickets."
 msgstr ""
-"Después de enviar su pedido, le redirigiremos a un proveedor de servicios de "
-"pago para que realice el pago. A continuación, se le redirigirá de nuevo "
-"aquí para obtener sus entradas."
+"Una vez que haya realizado su pedido, le redirigiremos a un proveedor de "
+"servicios de pago para completar el pago. Después volverá a esta página para "
+"obtener sus entradas."
 
 #: pretix_bitpay/templates/pretix_bitpay/control.html:6
 msgid "Invoice ID"
@@ -172,50 +174,52 @@ msgid ""
 "email with instructions on how to retrieve the refund. pretix, however, will "
 "mark the ticket as refunded immediately."
 msgstr ""
-"Tenga en cuenta que BitPay creará una \"solicitud de devolución\" y el "
-"usuario recibirá un correo electrónico con instrucciones sobre cómo "
-"recuperar el dinero. pretix, sin embargo, marcará el ticket como reembolsado "
-"inmediatamente."
+"Tenga en cuenta que BitPay creará una «solicitud de reembolso» y el usuario "
+"recibirá un correo electrónico con instrucciones para recibir el reembolso. "
+"Sin embargo, pretix marcará la entrada como reembolsada inmediatamente."
 
 #: pretix_bitpay/templates/pretix_bitpay/pending.html:3
 msgid ""
 "We're waiting for an answer from the payment provider regarding your "
 "payment. Please contact us if this takes more than a few hours."
 msgstr ""
-"Estamos esperando una respuesta del proveedor de pagos en relación con su "
-"pago. Póngase en contacto con nosotros si tarda más de unas horas."
+"Estamos esperando una respuesta del proveedor de servicios de pago en "
+"relación con su pago. Póngase en contacto con nosotros si tarda más de unas "
+"horas."
 
 #: pretix_bitpay/templates/pretix_bitpay/redirect.html:17
 msgid "The payment process has started in a new window."
-msgstr "El proceso de pago ha iniciado en una nueva ventana."
+msgstr "El proceso de pago se ha iniciado en una nueva ventana."
 
 #: pretix_bitpay/templates/pretix_bitpay/redirect.html:20
 msgid "The window to enter your payment data was not opened or was closed?"
-msgstr "¿La ventana para introducir sus datos de pago no se abrió o se cerró?"
+msgstr ""
+"¿No se ha abierto la ventana para introducir sus datos de pago o se ha "
+"cerrado?"
 
 #: pretix_bitpay/templates/pretix_bitpay/redirect.html:24
 msgid "Click here in order to open the window."
-msgstr "Haga clic aquí para abrir la ventana."
+msgstr "Pulse aquí para abrir la ventana."
 
 #: pretix_bitpay/views.py:125
 msgid "Your BitPay account has been disconnected."
-msgstr "Tu cuenta de BitPay ha sido desconectada."
+msgstr "Su cuenta de BitPay se ha desconectado."
 
 #: pretix_bitpay/views.py:175
 msgid ""
 "Sorry, there was an error in the payment process. Please check the link in "
 "your emails to continue."
 msgstr ""
-"Lo sentimos, hubo un error en el proceso de pago. Por favor, compruebe el "
-"enlace en sus correos electrónicos para continuar."
+"Lo sentimos, se ha producido un error durante el proceso de pago. Consulte "
+"el enlace de sus correos electrónicos para continuar."
 
 #: pretix_bitpay/views.py:190
 msgid "You are already connected to BitPay."
-msgstr "Ya estás conectado a BitPay."
+msgstr "Ya está conectado a BitPay."
 
 #: pretix_bitpay/views.py:216 pretix_bitpay/views.py:225
 msgid "Communication with BitPay was not successful."
-msgstr "La comunicación con BitPay no fue exitosa."
+msgstr "No se ha podido establecer la comunicación con BitPay."
 
 #~ msgid "This plugin allows you to receive Crypto payments via BitPay"
 #~ msgstr "Este plugin te permite recibir pagos con Crypto a través de BitPay"
